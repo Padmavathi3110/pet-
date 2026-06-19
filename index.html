@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawCare Hub - Your Ultimate Pet Companion</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <i class="fas fa-paw"></i>
+          <span>PawCare Hub</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#care-tips" class="nav-link">Care Tips</a></li>
+          <li><a href="#feeding" class="nav-link">Feeding</a></li>
+          <li><a href="#health" class="nav-link">Health</a></li>
+          <li><a href="#age-calc" class="nav-link">Age Calculator</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-heart"></i>
+          <span>Trusted by 50,000+ Pet Parents</span>
+        </div>
+        <h1 class="hero-title">
+          Caring for Your
+          <span class="hero-highlight">Furry Friends</span>
+        </h1>
+        <p class="hero-subtitle">
+          Discover expert tips, feeding schedules, and health advice to give
+          your beloved pets the happiest, healthiest life they deserve.
+        </p>
+        <div class="hero-buttons">
+          <a href="#care-tips" class="btn btn-primary">
+            <i class="fas fa-book-medical"></i> Explore Care Tips
+          </a>
+          <a href="#feeding" class="btn btn-outline">
+            <i class="fas fa-clock"></i> Feeding Schedule
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <i class="fas fa-dog"></i>
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Dog Tips</span>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-cat"></i>
+            <span class="stat-number">400+</span>
+            <span class="stat-label">Cat Tips</span>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-feather"></i>
+            <span class="stat-number">200+</span>
+            <span class="stat-label">Bird Tips</span>
+          </div>
+          <div class="stat-item">
+            <i class="fas fa-fish"></i>
+            <span class="stat-number">150+</span>
+            <span class="stat-label">Fish Tips</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-pets">
+        <div class="floating-pet pet-1">
+          <img
+            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=200&h=200&fit=crop"
+            alt="Happy dog"
+            loading="eager"
+          />
+        </div>
+        <div class="floating-pet pet-2">
+          <img
+            src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=200&h=200&fit=crop"
+            alt="Cute cat"
+            loading="eager"
+          />
+        </div>
+        <div class="floating-pet pet-3">
+          <img
+            src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=150&h=150&fit=crop"
+            alt="Colorful bird"
+            loading="lazy"
+          />
+        </div>
+        <div class="floating-pet pet-4">
+          <img
+            src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?w=150&h=150&fit=crop"
+            alt="Goldfish"
+            loading="lazy"
+          />
+        </div>
+      </div>
+      <div class="wave-divider">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path
+            d="M0,40 C360,120 720,0 1080,80 C1260,120 1380,60 1440,30 L1440,120 L0,120 Z"
+            fill="#f8fafc"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome" id="welcome">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Welcome</span>
+          <h2>
+            Welcome to
+            <span class="text-gradient">PawCare Hub</span>
+          </h2>
+          <p>
+            Your one-stop destination for everything pet care. We're passionate
+            about helping you raise happy, healthy pets with expert guidance and
+            practical tools.
+          </p>
+        </div>
+        <div class="welcome-cards">
+          <div class="welcome-card">
+            <div class="card-icon icon-purple">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>Expert Knowledge</h3>
+            <p>Curated tips from veterinarians and professional pet trainers.</p>
+          </div>
+          <div class="welcome-card">
+            <div class="card-icon icon-teal">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>Practical Tools</h3>
+            <p>Feeding trackers, age calculators, and more to simplify pet care.</p>
+          </div>
+          <div class="welcome-card">
+            <div class="card-icon icon-orange">
+              <i class="fas fa-heart-circle-check"></i>
+            </div>
+            <h3>Made with Love</h3>
+            <p>Built by pet lovers, for pet lovers. Your companion's well-being is our priority.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pet Care Tips Section -->
+    <section class="care-tips" id="care-tips">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Care Tips</span>
+          <h2>
+            Pet Care
+            <span class="text-gradient">Essentials</span>
+          </h2>
+          <p>
+            Species-specific care guides to keep your companions thriving.
+          </p>
+        </div>
+        <div class="tips-grid">
+          <!-- Dog Card -->
+          <div class="tip-card dog-card">
+            <div class="tip-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600&h=400&fit=crop"
+                alt="Golden retriever"
+                loading="lazy"
+              />
+              <div class="tip-card-badge">🐕</div>
+            </div>
+            <div class="tip-card-body">
+              <h3>Dogs</h3>
+              <ul>
+                <li><i class="fas fa-check-circle"></i> Daily walks (30-60 min)</li>
+                <li><i class="fas fa-check-circle"></i> Balanced diet with protein</li>
+                <li><i class="fas fa-check-circle"></i> Regular vet checkups</li>
+                <li><i class="fas fa-check-circle"></i> Dental care & grooming</li>
+                <li><i class="fas fa-check-circle"></i> Socialization & training</li>
+              </ul>
+              <button class="btn-tip-expand" data-pet="dog">
+                View Full Guide <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Cat Card -->
+          <div class="tip-card cat-card">
+            <div class="tip-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&h=400&fit=crop"
+                alt="Tabby cat"
+                loading="lazy"
+              />
+              <div class="tip-card-badge">🐈</div>
+            </div>
+            <div class="tip-card-body">
+              <h3>Cats</h3>
+              <ul>
+                <li><i class="fas fa-check-circle"></i> Clean litter box daily</li>
+                <li><i class="fas fa-check-circle"></i> Wet + dry food mix</li>
+                <li><i class="fas fa-check-circle"></i> Scratching posts needed</li>
+                <li><i class="fas fa-check-circle"></i> Regular flea prevention</li>
+                <li><i class="fas fa-check-circle"></i> Playtime & enrichment</li>
+              </ul>
+              <button class="btn-tip-expand" data-pet="cat">
+                View Full Guide <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bird Card -->
+          <div class="tip-card bird-card">
+            <div class="tip-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=600&h=400&fit=crop"
+                alt="Parakeet"
+                loading="lazy"
+              />
+              <div class="tip-card-badge">🦜</div>
+            </div>
+            <div class="tip-card-body">
+              <h3>Birds</h3>
+              <ul>
+                <li><i class="fas fa-check-circle"></i> Spacious cage setup</li>
+                <li><i class="fas fa-check-circle"></i> Seed + fresh fruit diet</li>
+                <li><i class="fas fa-check-circle"></i> Daily out-of-cage time</li>
+                <li><i class="fas fa-check-circle"></i> Clean water daily</li>
+                <li><i class="fas fa-check-circle"></i> Mental stimulation toys</li>
+              </ul>
+              <button class="btn-tip-expand" data-pet="bird">
+                View Full Guide <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Fish Card -->
+          <div class="tip-card fish-card">
+            <div class="tip-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?w=600&h=400&fit=crop"
+                alt="Goldfish in aquarium"
+                loading="lazy"
+              />
+              <div class="tip-card-badge">🐠</div>
+            </div>
+            <div class="tip-card-body">
+              <h3>Fish</h3>
+              <ul>
+                <li><i class="fas fa-check-circle"></i> Proper tank size (min 20L)</li>
+                <li><i class="fas fa-check-circle"></i> Filter & heater setup</li>
+                <li><i class="fas fa-check-circle"></i> Weekly 25% water changes</li>
+                <li><i class="fas fa-check-circle"></i> Species-appropriate food</li>
+                <li><i class="fas fa-check-circle"></i> Monitor water parameters</li>
+              </ul>
+              <button class="btn-tip-expand" data-pet="fish">
+                View Full Guide <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pet Feeding Schedule Tracker -->
+    <section class="feeding" id="feeding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Feeding Tracker</span>
+          <h2>
+            Feeding
+            <span class="text-gradient">Schedule</span>
+          </h2>
+          <p>
+            Never miss a meal — add and manage your pet's feeding times.
+          </p>
+        </div>
+        <div class="feeding-container">
+          <div class="feeding-form-wrapper">
+            <h3><i class="fas fa-plus-circle"></i> Add Feeding Time</h3>
+            <form id="feedingForm" class="feeding-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="petName">
+                    <i class="fas fa-paw"></i> Pet Name
+                  </label>
+                  <input
+                    type="text"
+                    id="petName"
+                    placeholder="e.g., Buddy"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="petType">
+                    <i class="fas fa-tag"></i> Pet Type
+                  </label>
+                  <select id="petType" required>
+                    <option value="">Select pet...</option>
+                    <option value="Dog 🐕">Dog 🐕</option>
+                    <option value="Cat 🐈">Cat 🐈</option>
+                    <option value="Bird 🦜">Bird 🦜</option>
+                    <option value="Fish 🐠">Fish 🐠</option>
+                    <option value="Other 🐾">Other 🐾</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="feedTime">
+                    <i class="fas fa-clock"></i> Feeding Time
+                  </label>
+                  <input type="time" id="feedTime" required />
+                </div>
+                <div class="form-group">
+                  <label for="foodType">
+                    <i class="fas fa-bowl-food"></i> Food Type
+                  </label>
+                  <select id="foodType" required>
+                    <option value="">Select food...</option>
+                    <option value="Dry Food">Dry Food</option>
+                    <option value="Wet Food">Wet Food</option>
+                    <option value="Treats">Treats</option>
+                    <option value="Fresh/Fruits">Fresh/Fruits</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fas fa-plus-circle"></i> Add Schedule
+              </button>
+            </form>
+          </div>
+          <div class="feeding-list-wrapper">
+            <h3><i class="fas fa-list-check"></i> Upcoming Feedings</h3>
+            <div class="feeding-filter">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="Dog 🐕">🐕 Dogs</button>
+              <button class="filter-btn" data-filter="Cat 🐈">🐈 Cats</button>
+              <button class="filter-btn" data-filter="Bird 🦜">🦜 Birds</button>
+              <button class="filter-btn" data-filter="Fish 🐠">🐠 Fish</button>
+            </div>
+            <div id="feedingList" class="feeding-list">
+              <div class="empty-state">
+                <i class="fas fa-bowl-food"></i>
+                <p>No feeding schedules yet. Add one above!</p>
+              </div>
+            </div>
+            <button id="clearAllBtn" class="btn btn-outline btn-sm" style="display:none;">
+              <i class="fas fa-trash"></i> Clear All Schedules
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Health Tips Section -->
+    <section class="health" id="health">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Health & Grooming</span>
+          <h2>
+            Pet Health
+            <span class="text-gradient">Tips</span>
+          </h2>
+          <p>
+            Keep your companions in peak condition with these essential health guidelines.
+          </p>
+        </div>
+        <div class="health-grid">
+          <div class="health-card">
+            <div class="health-icon">
+              <i class="fas fa-shield-virus"></i>
+            </div>
+            <h3>Vaccination Schedule</h3>
+            <p>
+              Keep your pets protected with timely vaccinations. Puppies and
+              kittens need a series of shots starting at 6-8 weeks, with boosters
+              every 1-3 years for adult pets.
+            </p>
+            <span class="health-tag">Preventive</span>
+          </div>
+          <div class="health-card">
+            <div class="health-icon">
+              <i class="fas fa-tooth"></i>
+            </div>
+            <h3>Dental Hygiene</h3>
+            <p>
+              Brush your pet's teeth 2-3 times weekly using pet-safe toothpaste.
+              Dental chews and professional cleanings prevent periodontal disease
+              that affects 80% of pets by age 3.
+            </p>
+            <span class="health-tag">Regular</span>
+          </div>
+          <div class="health-card">
+            <div class="health-icon">
+              <i class="fas fa-scissors"></i>
+            </div>
+            <h3>Grooming Routine</h3>
+            <p>
+              Brush coats 2-3 times weekly (daily for long-haired breeds). Trim
+              nails every 3-4 weeks, clean ears monthly, and bathe dogs every
+              4-6 weeks with pet-formulated shampoo.
+            </p>
+            <span class="health-tag">Grooming</span>
+          </div>
+          <div class="health-card">
+            <div class="health-icon">
+              <i class="fas fa-weight-scale"></i>
+            </div>
+            <h3>Weight Management</h3>
+            <p>
+              Obesity affects over 50% of pets. Measure food portions precisely,
+              limit treats to 10% of daily calories, and ensure 30+ minutes of
+              daily exercise for dogs.
+            </p>
+            <span class="health-tag">Nutrition</span>
+          </div>
+          <div class="health-card">
+            <div class="health-icon">
+              <i class="fas fa-bug-slash"></i>
+            </div>
+            <h3>Parasite Prevention</h3>
+            <p>
+              Use monthly flea, tick, and heartworm preventatives year-round.
+              Check for ticks after outdoor walks and keep your yard maintained
+              to reduce parasite habitats.
+            </p>
+            <span class="health-tag">Preventive</span>
+          </div>
+          <div class="health-card">
+            <div class="health-icon">
+              <i class="fas fa-kit-medical"></i>
+            </div>
+            <h3>First Aid Basics</h3>
+            <p>
+              Keep a pet first-aid kit with gauze, antiseptic wipes, tweezers,
+              and your vet's emergency number. Learn the Heimlich maneuver for
+              pets and know the nearest 24/7 animal hospital.
+            </p>
+            <span class="health-tag">Emergency</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pet Age Calculator -->
+    <section class="age-calc" id="age-calc">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Age Calculator</span>
+          <h2>
+            Pet Age to
+            <span class="text-gradient">Human Years</span>
+          </h2>
+          <p>
+            Ever wondered how old your pet is in human years? Find out below!
+          </p>
+        </div>
+        <div class="calculator-wrapper">
+          <div class="calculator-card">
+            <div class="calc-pet-selector">
+              <button class="pet-type-btn active" data-calc-pet="dog">
+                <span class="pet-emoji">🐕</span>
+                <span>Dog</span>
+              </button>
+              <button class="pet-type-btn" data-calc-pet="cat">
+                <span class="pet-emoji">🐈</span>
+                <span>Cat</span>
+              </button>
+              <button class="pet-type-btn" data-calc-pet="rabbit">
+                <span class="pet-emoji">🐰</span>
+                <span>Rabbit</span>
+              </button>
+            </div>
+            <div class="calc-main">
+              <div class="calc-input-group">
+                <label for="petAge">Your Pet's Age (years)</label>
+                <div class="age-input-wrapper">
+                  <input
+                    type="number"
+                    id="petAge"
+                    min="0.1"
+                    max="30"
+                    step="0.1"
+                    placeholder="0.0"
+                    value="3"
+                  />
+                  <span class="age-unit">years</span>
+                </div>
+                <input
+                  type="range"
+                  id="petAgeSlider"
+                  min="0.1"
+                  max="30"
+                  step="0.1"
+                  value="3"
+                  class="age-slider"
+                />
+                <div class="slider-labels">
+                  <span>0.1</span>
+                  <span>15</span>
+                  <span>30</span>
+                </div>
+              </div>
+              <div class="calc-result">
+                <div class="result-badge">
+                  <span class="result-label">Your pet is</span>
+                  <span class="result-number" id="humanAge">28</span>
+                  <span class="result-label">in human years</span>
+                </div>
+                <div class="life-stage" id="lifeStage">
+                  <i class="fas fa-star"></i>
+                  <span>Young Adult</span>
+                </div>
+                <p class="calc-note" id="calcNote">
+                  Dogs age faster in their first two years. A 1-year-old dog is
+                  roughly equivalent to a 15-year-old human.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get in Touch</span>
+          <h2>
+            Contact
+            <span class="text-gradient">Us</span>
+          </h2>
+          <p>
+            Have questions or suggestions? We'd love to hear from you!
+          </p>
+        </div>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <div class="contact-info-card">
+              <i class="fas fa-envelope"></i>
+              <h4>Email Us</h4>
+              <p>hello@pawcarehub.com</p>
+            </div>
+            <div class="contact-info-card">
+              <i class="fas fa-phone"></i>
+              <h4>Call Us</h4>
+              <p>+1 (555) 123-4567</p>
+            </div>
+            <div class="contact-info-card">
+              <i class="fas fa-location-dot"></i>
+              <h4>Visit Us</h4>
+              <p>123 Pet Lane, San Francisco, CA</p>
+            </div>
+            <div class="contact-socials">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  placeholder="John Doe"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Your Email</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  placeholder="john@example.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input
+                type="text"
+                id="contactSubject"
+                placeholder="How can we help?"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea
+                id="contactMessage"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo">
+              <i class="fas fa-paw"></i>
+              <span>PawCare Hub</span>
+            </a>
+            <p>
+              Your trusted companion for expert pet care advice, feeding
+              schedules, and health tips. Because every pet deserves the best.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#care-tips">Care Tips</a></li>
+              <li><a href="#feeding">Feeding Schedule</a></li>
+              <li><a href="#health">Health Tips</a></li>
+              <li><a href="#age-calc">Age Calculator</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Vet Directory</a></li>
+              <li><a href="#">Pet Food Guide</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Get the latest pet care tips delivered to your inbox.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" placeholder="Your email" required />
+              <button type="submit"><i class="fas fa-arrow-right"></i></button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 PawCare Hub. All rights reserved. Made with ❤️ for pets everywhere.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+      <i class="fas fa-check-circle"></i>
+      <span id="toastMessage"></span>
+    </div>
+
+    <!-- Full Guide Modal -->
+    <div id="guideModal" class="modal-overlay">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">
+          <i class="fas fa-times"></i>
+        </button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
